@@ -60,3 +60,9 @@ Download the [network formulas](appendices/d/network_formulas.py) and their
 `python3 -m unittest -v test_network_formulas.py` from that folder.
 
 [First Edition corrections](ERRATA.md)
+
+## License
+
+The companion files are licensed for individual, noncommercial study and
+private lab practice. See the [VERIQTA PRESS Companion Materials License](LICENSE)
+for the full terms and permissions.

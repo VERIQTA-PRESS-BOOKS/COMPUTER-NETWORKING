@@ -32,6 +32,21 @@ terraform validate
 terraform plan -var="availability_zone=us-east-1a" -out=network.tfplan
 ```
 
+## Verify without an AWS account
+
+Install the AWS audit dependency in the virtual environment as shown above.
+The SDK test supplies local responses for route-table pagination, active and
+blackhole routes, missing IPv4 defaults, and denied access. The Terraform test
+uses a mock provider. It requires Terraform 1.7 or later and access to the
+provider registry during initialization. These checks require no AWS
+credentials and create no cloud resources.
+
+```bash
+python -m unittest -v test_audit_default_routes.py
+terraform init -backend=false
+terraform test
+```
+
 ## Files
 
 - [audit_default_routes.py](audit_default_routes.py)
@@ -40,5 +55,7 @@ terraform plan -var="availability_zone=us-east-1a" -out=network.tfplan
 - [outputs.tf](outputs.tf)
 - [requirements.txt](requirements.txt)
 - [validate_cloud_cidrs.py](validate_cloud_cidrs.py)
+- [test_audit_default_routes.py](test_audit_default_routes.py)
+- [Terraform mock test](tests/network.tftest.hcl)
 - [variables.tf](variables.tf)
 - [versions.tf](versions.tf)
