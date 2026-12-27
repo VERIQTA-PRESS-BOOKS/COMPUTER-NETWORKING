@@ -1,0 +1,10 @@
+{
+  "device": "leaf-01",
+  "interfaces": [
+    {
+      "name": "Ethernet1",
+      "enabled": true,
+      "mtu": 9000
+    }
+  ]
+}

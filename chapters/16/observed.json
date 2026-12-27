@@ -1,0 +1,14 @@
+{
+  "interfaces": {
+    "Ethernet1": {
+      "description": "Spine-01 uplink",
+      "enabled": true,
+      "mtu": 1500
+    },
+    "Ethernet2": {
+      "description": "Spine-02 uplink",
+      "enabled": false,
+      "mtu": 9000
+    }
+  }
+}

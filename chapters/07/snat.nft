@@ -1,0 +1,8 @@
+table ip nat {
+    chain postrouting {
+        type nat hook postrouting priority srcnat;
+        policy accept;
+
+        ip saddr 10.0.1.0/24 oifname "eth1" snat to 203.0.113.5
+    }
+}

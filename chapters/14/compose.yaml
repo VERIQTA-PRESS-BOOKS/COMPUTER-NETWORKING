@@ -1,0 +1,22 @@
+services:
+  frontend:
+    image: nginx:alpine
+    ports:
+      - "127.0.0.1:8081:80"
+    networks:
+      - application
+
+  backend:
+    image: nginx:alpine
+    networks:
+      - application
+
+  diagnostic:
+    image: alpine:3.21
+    command: ["sleep", "3600"]
+    networks:
+      - application
+
+networks:
+  application:
+    driver: bridge

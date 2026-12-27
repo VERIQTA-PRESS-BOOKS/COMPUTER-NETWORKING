@@ -1,0 +1,16 @@
+table inet ch12_lab {
+    chain input {
+        type filter hook input priority filter;
+        policy drop;
+
+        iifname "lo" accept
+        ct state invalid drop
+        ct state established,related accept
+
+        ip protocol icmp accept
+        meta l4proto ipv6-icmp accept
+
+        limit rate 5/second log prefix "CH12-DROP: "
+        counter drop
+    }
+}

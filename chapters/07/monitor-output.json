@@ -1,0 +1,9 @@
+{
+"timestamp": "2026-01-24T14:00:00+00:00",
+"component": "linux_conntrack",
+"active_entries": 245000,
+"maximum_entries": 262144,
+"remaining_entries": 17144,
+"utilization_percent": 93.46,
+"status": "WARNING"
+}

@@ -1,0 +1,12 @@
+[
+  {
+    "name": "local-web",
+    "host": "127.0.0.1",
+    "port": 8000
+  },
+  {
+    "name": "local-unused-port",
+    "host": "127.0.0.1",
+    "port": 18081
+  }
+]

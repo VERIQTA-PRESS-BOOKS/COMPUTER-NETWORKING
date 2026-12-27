@@ -1,0 +1,6 @@
+{"timestamp":"2026-01-15T10:04:12Z","device":"leaf-01","severity":"WARN","event":"link_down"}
+{"timestamp":"2026-01-15T10:04:13Z","device":"leaf-01","severity":"WARN","event":"bgp_down"}
+{"timestamp":"2026-01-15T10:04:14Z","device":"leaf-02","severity":"INFO","event":"route_update"}
+{"timestamp":"2026-01-15T10:04:16Z","device":"api-01","severity":"ERROR","event":"upstream_timeout"}
+{"timestamp":"2026-01-15T10:04:20Z","device":"api-01","severity":"ERROR","event":"upstream_timeout"}
+{"timestamp":"2026-01-15T10:05:00Z","device":"leaf-01","severity":"INFO","event":"link_up"}

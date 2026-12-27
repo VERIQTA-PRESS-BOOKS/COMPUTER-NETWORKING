@@ -1,0 +1,8 @@
+table ip nat {
+    chain prerouting {
+        type nat hook prerouting priority dstnat;
+        policy accept;
+
+        iifname "eth1" ip daddr 203.0.113.5 tcp dport 443 dnat to 10.0.1.50:8443
+    }
+}
