@@ -15,6 +15,8 @@ python3 tcp_client.py
 python3 tcp_healthcheck.py 127.0.0.1 9000
 ```
 
+The server echoes the payload with an ACK prefix when it fits in a response frame. For the largest valid requests it sends a short ACK.
+
 ## Files
 
 - [tcp_client.py](tcp_client.py)

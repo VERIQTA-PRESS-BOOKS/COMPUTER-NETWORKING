@@ -52,3 +52,11 @@ python3 subnet_calculator.py 192.168.10.25/26
 [Open an issue](https://github.com/VERIQTA-PRESS-BOOKS/COMPUTER-NETWORKING/issues/new) with the chapter, filename, command, operating system, and relevant error. Remove secrets and private network details before posting.
 
 [VERIQTA PRESS](https://www.veriqtapress.com)
+
+## Appendix D
+
+Download the [network formulas](appendices/d/network_formulas.py) and their
+[unit tests](appendices/d/test_network_formulas.py) into the same folder. Run
+`python3 -m unittest -v test_network_formulas.py` from that folder.
+
+[First Edition corrections](ERRATA.md)

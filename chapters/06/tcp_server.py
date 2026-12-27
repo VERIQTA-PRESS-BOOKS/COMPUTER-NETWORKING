@@ -76,7 +76,7 @@ def main():
 
                     send_message(
                         connection,
-                        b"ACK: " + message
+                        b"ACK: " + message if len(message) <= 65531 else b"ACK"
                     )
 
                 except (
