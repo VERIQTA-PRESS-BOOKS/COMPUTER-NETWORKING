@@ -6,15 +6,15 @@ Validate nftables syntax and read connection-tracking status.
 
 ## Try it
 
-Use a Linux VM with nftables. The validation script requests sudo and checks the file without applying rules. Follow the text for the namespaces, firewall placement, and VPN setup.
+Use a Linux VM with nftables. Create the chapter’s namespaces first. Validate the default-deny rules inside the server namespace. The separate validation script checks syntax without applying rules. Follow the text for the namespaces, firewall placement, and VPN setup.
 
 ```bash
-bash firewall-validation.sh firewall-lab.nft
+sudo ip netns exec ch12-server nft -c -f ch12-lab.nft
 python3 conntrack_monitor.py
 ```
 
 ## Files
 
 - [conntrack_monitor.py](conntrack_monitor.py)
-- [firewall-lab.nft](firewall-lab.nft)
+- [ch12-lab.nft](ch12-lab.nft)
 - [firewall-validation.sh](firewall-validation.sh)

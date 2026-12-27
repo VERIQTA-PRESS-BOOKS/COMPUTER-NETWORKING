@@ -1,0 +1,13 @@
+table ip labnat {
+    chain prerouting {
+        type nat hook prerouting priority dstnat;
+        policy accept;
+    }
+
+    chain postrouting {
+        type nat hook postrouting priority srcnat;
+        policy accept;
+
+        ip saddr 10.70.1.0/24 oifname "g1" snat to 198.51.100.1
+    }
+}

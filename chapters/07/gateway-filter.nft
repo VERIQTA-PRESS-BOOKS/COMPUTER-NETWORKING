@@ -1,0 +1,11 @@
+table inet labfilter {
+    chain forward {
+        type filter hook forward priority filter;
+        policy drop;
+        ct state invalid counter drop
+        ct state established,related counter accept
+        iifname "g0" oifname "g1" ip saddr 10.70.1.0/24 ip daddr 198.51.100.10 tcp dport 8080 ct state new counter accept
+        iifname "g1" oifname "g0" ip daddr 10.70.1.10 tcp dport 9090 ct status dnat ct state new counter accept
+        counter log prefix "LAB-NAT-DROP " drop
+    }
+}

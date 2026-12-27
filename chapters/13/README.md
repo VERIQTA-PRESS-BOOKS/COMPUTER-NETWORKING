@@ -12,6 +12,26 @@ The CIDR check works offline. The route audit uses boto3 and AWS credentials wit
 python3 validate_cloud_cidrs.py cidrs.json
 ```
 
+## AWS and Terraform
+
+Install the AWS audit dependency in a virtual environment. Use a lab AWS identity with permission to describe route tables, and select the region you want to inspect.
+
+```bash
+python3 -m venv .venv
+source .venv/bin/activate
+python -m pip install -r requirements.txt
+python audit_default_routes.py --region us-east-1
+```
+
+Run Terraform from this chapter folder. Choose an availability zone in the configured region. Chapter 13 walks through reviewing the plan, optional deployment, and teardown.
+
+```bash
+terraform init
+terraform fmt -check
+terraform validate
+terraform plan -var="availability_zone=us-east-1a" -out=network.tfplan
+```
+
 ## Files
 
 - [audit_default_routes.py](audit_default_routes.py)
