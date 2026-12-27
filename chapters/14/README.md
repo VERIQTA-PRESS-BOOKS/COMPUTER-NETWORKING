@@ -27,7 +27,7 @@ kubectl rollout status deployment/web -n ch14 --timeout=120s
 python3 audit_service_endpoints.py --namespace ch14
 ```
 
-Create the trusted and untrusted client Pods and establish the baseline in the book before applying `kubernetes/web-policy.yaml`. Repeat both requests after applying the policy. Delete the `ch14` namespace when you finish.
+Use the [NetworkPolicy lab guide](NETWORK-POLICY.md) for the pinned Calico setup, client commands, expected results, and cleanup.
 
 ## Files
 
